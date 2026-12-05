@@ -1,161 +1,67 @@
 <!DOCTYPE html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ورشة بغداد</title>
-
-<style>
-body {
-  margin: 0;
-  font-family: "Segoe UI", Arial;
-  background: #f4f6f8;
-  direction: rtl;
-}
-
-/* HEADER */
-header {
-  background: linear-gradient(135deg, #0C8CE9, #003e99);
-  color: white;
-  padding: 40px 20px;
-  text-align: center;
-}
-
-header h1 {
-  margin: 0;
-  font-size: 30px;
-}
-
-header p {
-  margin: 10px 0;
-}
-
-/* BUTTONS */
-.btn {
-  display: inline-block;
-  margin: 10px;
-  padding: 12px 20px;
-  border-radius: 10px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.btn-main {
-  background: #FFD700;
-  color: black;
-}
-
-.btn-call {
-  background: #28a745;
-  color: white;
-}
-
-/* SECTIONS */
-.container {
-  padding: 20px;
-}
-
-.card {
-  background: white;
-  margin-bottom: 15px;
-  padding: 20px;
-  border-radius: 15px;
-  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
-}
-
-.card h2 {
-  color: #0C8CE9;
-}
-
-/* SERVICES */
-.services {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.service {
-  flex: 1 1 45%;
-  background: #eaf4ff;
-  padding: 12px;
-  border-radius: 10px;
-  text-align: center;
-}
-
-/* MAP */
-iframe {
-  width: 100%;
-  border-radius: 10px;
-  margin-top: 10px;
-}
-
-/* WHATSAPP FLOAT */
-.whatsapp {
-  position: fixed;
-  bottom: 20px;
-  left: 20px;
-  background: #25D366;
-  color: white;
-  padding: 15px;
-  border-radius: 50%;
-  font-size: 20px;
-  text-decoration: none;
-}
-
-/* FOOTER */
-footer {
-  text-align: center;
-  padding: 15px;
-  color: #777;
-}
-</style>
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="الموقع الرسمي لتطبيق ورشة بغداد لفحص السيارات عبر OBD والتشخيص والحجز ومتابعة الصيانة والطلبات.">
+  <title>ورشة بغداد</title>
+  <link rel="stylesheet" href="site.css">
 </head>
+<body class="homepage">
+  <header>
+    <h1>🚗 ورشة بغداد</h1>
+    <p>الموقع الرسمي لتطبيق ورشة بغداد لخدمات فحص السيارات وتشخيصها وصيانتها</p>
+    <a class="btn btn-main" href="#download">تحميل التطبيق</a>
+    <a class="btn btn-call" href="tel:+9647719151702">اتصال&nbsp;مباشر</a>
+  </header>
 
-<body>
+  <main class="container">
+    <section class="card">
+      <h2>تطبيق ورشة بغداد</h2>
+      <p>افحص سيارتك عبر قطعة <bdi dir="ltr">OBD</bdi> متوافقة تتصل بالبلوتوث، واقرأ أكواد الأعطال والبيانات الحية التي تدعمها السيارة. تستطيع أيضًا طلب تشخيص عن بُعد أو مساعدة فنية، والاستفسار عن أرقام القطع والحساسات، وحجز موعد للورشة، ومتابعة طلباتك وسجل الصيانة من التطبيق.</p>
+      <p>يمكنك تسجيل الدخول بحساب Google لإنشاء حسابك أو العودة إليه ومتابعة طلباتك. تشرح <a href="privacy.html#google-data">سياسة الخصوصية</a> بيانات حساب Google التي يستخدمها التطبيق.</p>
+    </section>
 
-<header>
-  <h1>🚗 ورشة بغداد</h1>
-  <p>تشخيص وصيانة السيارات بأحدث الأجهزة</p>
+    <section class="card" id="download">
+      <h2>تحميل التطبيق</h2>
+      <div class="links download-links">
+        <a class="btn btn-main" href="https://play.google.com/store/apps/details?id=com.warshatbaghdad.app" aria-label="تحميل تطبيق ورشة بغداد من Google Play"><bdi dir="ltr">Google Play</bdi></a>
+        <a class="btn btn-main" href="https://apps.apple.com/app/id6803626004" aria-label="تحميل تطبيق ورشة بغداد من App Store"><bdi dir="ltr">App Store</bdi></a>
+      </div>
+    </section>
 
-  <a class="btn btn-main" href="#">تحميل التطبيق</a>
-  <a class="btn btn-call" href="tel:07700000000">اتصال مباشر</a>
-</header>
+    <section class="card">
+      <h2>خدمات الورشة</h2>
+      <p>ورشة بغداد متخصصة بفحص وتشخيص أعطال السيارات في بغداد.</p>
+      <div class="services">
+        <div class="service">فحص كمبيوتر</div>
+        <div class="service">تشخيص أعطال</div>
+        <div class="service">صيانة دورية</div>
+        <div class="service">برمجة سيارات</div>
+      </div>
+    </section>
 
-<div class="container">
+    <section class="card">
+      <h2>موقعنا</h2>
+      <iframe title="خريطة بغداد على خرائط Google" height="250" loading="lazy"
+        src="https://maps.google.com/maps?q=baghdad&amp;t=&amp;z=13&amp;ie=UTF8&amp;iwloc=&amp;output=embed">
+      </iframe>
+    </section>
 
-  <div class="card">
-    <h2>من نحن</h2>
-    <p>
-      ورشة بغداد متخصصة بفحص وتشخيص أعطال السيارات باستخدام أجهزة حديثة مثل Topdon.
-      نضمن لك تشخيص دقيق وخدمة سريعة.
-    </p>
-  </div>
+    <section class="card" id="support">
+      <h2>الدعم الفني</h2>
+      <p>تواصل معنا عبر الدعم الفني في التطبيق، أو عبر البريد <a href="mailto:a.am96941@gmail.com"><bdi dir="ltr">a.am96941@gmail.com</bdi></a> أو الهاتف <a href="tel:+9647719151702"><bdi dir="ltr">+9647719151702</bdi></a>.</p>
+    </section>
+  </main>
 
-  <div class="card">
-    <h2>خدماتنا</h2>
-    <div class="services">
-      <div class="service">فحص كمبيوتر</div>
-      <div class="service">تشخيص أعطال</div>
-      <div class="service">صيانة دورية</div>
-      <div class="service">برمجة سيارات</div>
-    </div>
-  </div>
+  <a class="support-shortcut" href="#support" aria-label="قنوات الدعم الفني">📲</a>
 
-  <div class="card">
-    <h2>موقعنا</h2>
-    <iframe height="250"
-      src="https://maps.google.com/maps?q=baghdad&t=&z=13&ie=UTF8&iwloc=&output=embed">
-    </iframe>
-  </div>
-
-</div>
-
-<a class="whatsapp" href="https://wa.me/9647700000000">📲</a>
-
-<footer>
-  © 2026 ورشة بغداد
-</footer>
-
+  <footer>
+    <nav class="links" aria-label="روابط التطبيق">
+      <a href="privacy.html">سياسة الخصوصية</a>
+      <a href="terms.html">شروط الاستخدام</a>
+    </nav>
+    <p>© 2026 ورشة بغداد</p>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,163 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", Arial;
+  background: #f4f6f8;
+  direction: rtl;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(135deg, #0C8CE9, #003e99);
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 30px;
+}
+
+header p {
+  margin: 10px 0;
+}
+
+/* BUTTONS */
+.btn {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn-main {
+  background: #FFD700;
+  color: black;
+}
+
+.btn-call {
+  background: #28a745;
+  color: white;
+}
+
+/* SECTIONS */
+.container {
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  margin-bottom: 15px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+  color: #0C8CE9;
+}
+
+/* SERVICES */
+.services {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.service {
+  flex: 1 1 45%;
+  background: #eaf4ff;
+  padding: 12px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+/* MAP */
+iframe {
+  width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* SUPPORT SHORTCUT */
+.support-shortcut {
+  position: fixed;
+  bottom: 20px;
+  left: 20px;
+  background: #25D366;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+  color: #777;
+}
+
+a {
+  color: #003e99;
+  overflow-wrap: anywhere;
+}
+
+a:focus-visible {
+  outline: 2px solid #0C8CE9;
+  outline-offset: 4px;
+}
+
+header a:focus-visible {
+  outline-color: white;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+}
+
+.download-links {
+  gap: 10px;
+}
+
+.download-links .btn {
+  margin: 0;
+}
+
+footer .links {
+  justify-content: center;
+}
+
+.legal-page .container {
+  max-width: 860px;
+  margin: 0 auto;
+  line-height: 1.8;
+}
+
+.legal-page .card h2 {
+  margin-top: 0;
+}
+
+.legal-page .card > :last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 560px) {
+  .homepage .card {
+    padding-left: 24px;
+  }
+
+  .support-shortcut {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    left: 0;
+    padding: 0;
+  }
+}
