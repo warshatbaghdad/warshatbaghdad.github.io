@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="How Baghdad Workshop collects, uses, stores, shares, protects, and deletes Google Sign-In data and vehicle-service information.">
+  <title>Privacy Policy | Baghdad Workshop</title>
+  <link rel="stylesheet" href="../site.css">
+  <link rel="alternate" hreflang="ar" href="../privacy.html">
+</head>
+<body class="legal-page">
+  <header>
+    <h1>Privacy Policy</h1>
+    <p>Baghdad Workshop <bdi lang="ar" dir="rtl">ورشة بغداد</bdi></p>
+    <p>Last updated <time datetime="2026-12-07">December 7, 2026</time></p>
+    <a class="language-link" href="../privacy.html" lang="ar" hreflang="ar">العربية</a>
+  </header>
+
+  <main class="container">
+    <p>This policy explains how Baghdad Workshop in Baghdad, Iraq handles your information when you use its Android or iOS app or visit its official website. The app provides vehicle inspection, OBD readings, diagnosis, workshop bookings, maintenance records, spare-part and sensor services, and support.</p>
+    <nav class="links" aria-label="Privacy policy sections">
+      <a href="#google-data">Google data</a>
+      <a href="#obd-data">OBD scan data</a>
+      <a href="#ai-diagnosis">AI diagnosis</a>
+      <a href="#deletion">Retention and deletion</a>
+    </nav>
+
+    <section class="card" id="google-data">
+      <h2>Google Sign-In data</h2>
+
+      <h3>What we access and how</h3>
+      <p>When you choose Google Sign-In and allow basic identity sharing, we receive your Google account identifier, display name, email address, and profile photo URL when available. We receive an ID token for Firebase Authentication to validate. The app limits the Google account permissions it requests to sign-in, basic profile, and email. Google handles the entry of Google credentials on its own interface.</p>
+
+      <h3>How we use it</h3>
+      <p>We use the account identifier and email to link Google Sign-In to your Baghdad Workshop account, create or locate your account, and verify your identity when you sign in or confirm deletion. We use the name and photo URL in your account profile. The email address can help determine eligibility for access to the app administration panel. The profile name can be included in service requests, conversations, or related OBD logs. The name and email can also be recorded in the OBD adapter activation log associated with your account.</p>
+
+      <h3>Storage and protection</h3>
+      <p>Firebase Authentication manages the identity linked to Google and the app session. We save your Baghdad Workshop account identifier, sign-in method, name, email address, and available photo URL in your Cloud Firestore profile. The ID token is used for authentication and kept outside the Firestore profile. We use HTTPS and account- and role-based access permissions. The Firebase services we use also encrypt cloud account data at rest. <a href="https://firebase.google.com/support/privacy">Firebase privacy and security</a></p>
+
+      <h3>Access, sharing, and Limited Use</h3>
+      <p>Google processes your identity to provide sign-in. Our Firebase services process it to verify your account, store your profile, and operate the app. Authorized staff can access relevant account and service records to administer the account, handle a request, check an activation, or protect the service. When you use a feature that shares a request or conversation with another participant, your recorded name can appear to that participant as needed and as permitted by the feature. Other disclosures are limited to security needs or applicable legal obligations.</p>
+      <p>Baghdad Workshop's use and transfer of information received from Google APIs complies with the Google API Services User Data Policy, including applicable Limited Use requirements. We use Google data for the purposes described in this section and prohibit its sale, rental, transfer to advertisers or data brokers, and use for advertising or credit determinations. <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a></p>
+
+      <h3>Retention and deletion</h3>
+      <p>We retain Google data in the authentication record and basic profile for the lifetime of your Baghdad Workshop account. Copies associated with a request, activation, or scan log may be retained when needed to handle the service, protect accounts, or meet a legal obligation. The <a href="#deletion">retention and deletion section</a> explains what account deletion removes and how to request deletion of related copies. You can manage sign-in permission in your <a href="https://myaccount.google.com/connections">Google Account connections</a>.</p>
+    </section>
+
+    <section class="card" id="service-data">
+      <h2>Account, vehicle, and service information</h2>
+      <ul>
+        <li><strong>Account and contact.</strong> Depending on your sign-in method, we handle your name, email, photo URL, account identifier, and phone number for SMS verification or contact when you provide it. Sign in with Apple may be available on supported devices. We also keep account types, roles and status, last activity timestamps, service settings, and eligibility information.</li>
+        <li><strong>Vehicle and maintenance.</strong> We keep details you add about your vehicle, such as its market or country of manufacture, make, model, year, engine information, vehicle identification number (VIN), and odometer reading and unit. Maintenance records include the work, dates, and readings you record.</li>
+        <li><strong>Bookings and service requests.</strong> We process descriptions of vehicle problems, parts, or sensors, and the details, photos, and files you submit, along with appointment times, request status, replies, and reports. Delivery orders may include your name, contact number, delivery address, and a nearby landmark. We use this information to receive, fulfill, and follow up on your request.</li>
+        <li><strong>Payments and adapters.</strong> We may keep payment amount, method and status, an order reference, a receipt, or the payment proof you submit. An external payment provider such as SuperQi handles information you enter on its platform. When an adapter is assigned or activated, we process the serial number, code verification details, activation status, and associated account.</li>
+        <li><strong>Support and conversations.</strong> We process contact details, messages, photos, attachments, feedback, conversation reports, and read status or associated requests. Messages and attachments can be seen by the participants or authorized support staff according to the channel used.</li>
+        <li><strong>Workshops and dealers.</strong> If you apply for membership or make an offer, we may process business and owner details, contact numbers, addresses, business photos, supporting documents, and offers. Authorized parties can access relevant offer or request details, including the contact or delivery details needed to follow up on their transaction.</li>
+      </ul>
+    </section>
+
+    <section class="card" id="obd-data">
+      <h2>OBD scans and technical logs</h2>
+      <p>The app requests Bluetooth or nearby-device access to connect to a diagnostic adapter. Some Android versions require location permission to discover Bluetooth devices. Depending on what your vehicle supports, a scan reads its VIN, trouble codes and status, and live readings from electronic modules. We use the readings to display vehicle status and prepare a report when requested.</p>
+      <p>A technical log can contain scan times and duration, the Bluetooth adapter name and address, the protocol, raw commands and responses, readings, results, errors, and the app version. It can be linked to your account identifier, name, contact number, and vehicle details. We use logs to troubleshoot connections and improve diagnostic reading accuracy.</p>
+      <p>The app keeps up to 20 recent logs on your device. If a customer approves sending technical logs, the app can automatically upload eligible logs to Cloud Firestore when connected. App owner accounts can upload their own logs automatically. Full uploaded technical logs are available to the authorized app owner. Contact support to follow up on an uploaded log or request deletion.</p>
+    </section>
+
+    <section class="card" id="ai-diagnosis">
+      <h2>AI diagnosis and attachment processing</h2>
+      <p>When you submit a smart diagnosis request, our server sends OpenAI the fields needed for diagnosis. They can include the vehicle description, symptoms, answers, trouble codes, selected OBD report details when supplied, the URL of a photo you attach to the problem report, and a safety identifier derived from your app account identifier. Some requests use a limited search for relevant technical references.</p>
+      <p>Authentication and Google account profile fields such as sign-in tokens, account email, and profile photo URL are outside the structured diagnostic inputs. Free text and attachments can contain any information you choose to include. Share only what is needed to explain the vehicle fault. The service returns a written preliminary diagnosis or a follow-up question, and the app saves the result with your request. The app does not use Google APIs to create AI-generated non-consensual intimate imagery (AI NCII).</p>
+      <p>Our server uses <code>store: false</code> to ask OpenAI to skip storing the response as application state. OpenAI may process inputs, outputs, and safety logs under its own data controls. <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI API data controls</a></p>
+    </section>
+
+    <section class="card" id="providers">
+      <h2>Service providers and operational data</h2>
+      <ul>
+        <li>Google Firebase hosts account and service data in Authentication and Cloud Firestore, stores files and photos in Cloud Storage, and runs backend processing in Cloud Functions. Data is transmitted over secure connections. Providers may process data in other countries.</li>
+        <li>We use Firebase Cloud Messaging to associate a notification token with your account and deliver service updates. We may record notification status, openings, and destinations. Firebase Analytics events such as opening a tool or notification help us understand feature usage. App-instance identifiers and other operational information may be processed under the service settings.</li>
+        <li>We use app or device integrity information through Firebase App Check to validate requests and protect accounts. This includes Play Integrity on Android. Server logs may contain operational events, errors, and request references for service operation and security.</li>
+        <li>Baghdad Workshop staff and the technician, workshop, or dealer involved in a service may receive information needed to fulfill it. Diagnosis or payment providers receive information when you request the relevant service. We may disclose information as needed to prevent abuse or meet a legal obligation. We prohibit selling or renting personal data.</li>
+        <li>GitHub Pages hosts the site and may log visitors' IP addresses for security. If the embedded map loads, Google Maps processes browser requests and connection information to display it. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages data collection</a></li>
+      </ul>
+    </section>
+
+    <section class="card" id="deletion">
+      <h2>Retention, deletion, and privacy requests</h2>
+      <p>We keep basic account data for the lifetime of the account. The retention of requests, messages, payments, activation records, and technical logs depends on the time needed to complete a service, handle a warranty or dispute, protect accounts, and comply with legal obligations. The app sets no single automatic deletion period for these cloud records. Older local logs are replaced after the 20-log limit is reached, and you can remove locally stored app data using your device controls.</p>
+      <p>To delete your account in the app, open My Account, then More Options, then Delete Account Permanently. The app asks you to verify ownership again. A successful deletion removes the Firebase Authentication account and the basic Cloud Firestore profile document. Separate records and attachments may remain, including requests, support messages, adapter activation records, and uploaded scans. You can request deletion of those records separately.</p>
+      <p>To request a copy or correction of your data, or ask us to delete related records, contact support or use the <a href="https://vaghdad-workshop.web.app/">account and data deletion request page</a>. Identify the account and the type of record so we can verify ownership and review which data can be deleted and which data needs to be retained for a lawful reason. Manage Google sign-in permission in your <a href="https://myaccount.google.com/connections">Google Account connections</a>, and use the deletion process above for information stored by Baghdad Workshop.</p>
+    </section>
+
+    <section class="card">
+      <h2>Policy changes and contact</h2>
+      <p>We publish changes here and update the policy date. If our use of Google data changes, we notify users and request the consent required before using the data in a new way.</p>
+      <p>For privacy questions or data requests, contact in-app support, email <a href="mailto:a.am96941@gmail.com">a.am96941@gmail.com</a>, or call <a href="tel:+9647719151702">+9647719151702</a>.</p>
+      <p>Baghdad Workshop, Baghdad, Iraq</p>
+    </section>
+  </main>
+
+  <footer>
+    <nav class="links" aria-label="Baghdad Workshop links">
+      <a href="./">Homepage</a>
+      <a href="terms.html">Terms of Service</a>
+    </nav>
+    <p>© 2026 Baghdad Workshop</p>
+  </footer>
+</body>
+</html>

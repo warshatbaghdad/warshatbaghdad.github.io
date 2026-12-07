@@ -2,7 +2,6 @@ body {
   margin: 0;
   font-family: "Segoe UI", Arial;
   background: #f4f6f8;
-  direction: rtl;
 }
 
 /* HEADER */
@@ -113,6 +112,14 @@ a:focus-visible {
 
 header a:focus-visible {
   outline-color: white;
+}
+
+header .language-link {
+  display: table;
+  margin: 8px auto 0;
+  padding: 6px 10px;
+  color: white;
+  font-weight: bold;
 }
 
 .links {
